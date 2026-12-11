@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<!-- Set the page title, mobile viewport, and description used by search engines. -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jonas Boussanzi’s portfolio of UX design, web publishing, and digital campaigns.">
+  <title>Coursework | Jonas Boussanzi</title>
+  <!-- Load Bootstrap and Animate.css before the custom stylesheet so local overrides apply. -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <!-- Give keyboard users a way to bypass the shared navigation. -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <!-- Relative page links resolve both locally and under /portfolio/ on GitHub Pages. -->
+    <nav class="container d-flex flex-wrap justify-content-between align-items-center gap-3 py-3" aria-label="Main navigation">
+      <a class="wordmark d-inline-flex align-items-center gap-2" href="index.html"><span class="monogram" aria-hidden="true">JB</span> Jonas Boussanzi</a>
+      <ul class="nav flex-wrap gap-3 gap-sm-4">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="websites.html">Websites</a></li>
+        <li><a href="coursework.html" aria-current="page">Coursework</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="container section-space coursework" aria-labelledby="coursework-title">
+      <h1 id="coursework-title" class="section-title">Coursework</h1>
+      <!-- Group related storefront screenshots under one project heading. -->
+      <article class="project mb-4">
+        <div class="project-copy">
+          <p class="eyebrow">Shopify storefront</p>
+          <h2 class="project-title">Northline Basics</h2>
+          <p>I built a Shopify storefront for everyday apparel and accessories. I developed its visual identity, wrote store content, and organized the navigation around the catalogue and blog.</p>
+        </div>
+        <figure class="mb-0">
+          <!-- Keep the screenshot's original aspect ratio and offer two image widths. -->
+          <picture>
+            <img src="images/northline-560.webp" srcset="images/northline-560.webp 560w, images/northline-1120.webp 1120w" sizes="(min-width: 1200px) 1114px, (min-width: 992px) 934px, (min-width: 768px) 694px, (min-width: 576px) 514px, calc(100vw - 26px)" width="1120" height="445" loading="lazy" alt="Northline Basics storefront with an apparel hero and Shop all button.">
+          </picture>
+          <figcaption class="px-3 py-2">Storefront homepage</figcaption>
+        </figure>
+        <figure class="mb-0">
+          <!-- Keep the screenshot's original aspect ratio and offer two image widths. -->
+          <picture>
+            <img src="images/northline-arrivals-560.webp" srcset="images/northline-arrivals-560.webp 560w, images/northline-arrivals-1120.webp 1120w" sizes="(min-width: 1200px) 1114px, (min-width: 992px) 934px, (min-width: 768px) 694px, (min-width: 576px) 514px, calc(100vw - 26px)" width="1120" height="464" loading="lazy" alt="Northline Basics New arrivals section and email signup.">
+          </picture>
+          <figcaption class="px-3 py-2">New arrivals and email signup</figcaption>
+        </figure>
+      </article>
+
+      <article class="project mb-4">
+        <div class="project-copy">
+          <h2 class="project-title">BoussEmpire</h2>
+          <p>I built a digital agency website project with homepage links to the agency overview and team using WordPress.</p>
+        </div>
+        <figure class="mb-0">
+          <!-- Keep the screenshot's original aspect ratio and offer two image widths. -->
+          <picture>
+            <img src="images/boussempire-560.webp" srcset="images/boussempire-560.webp 560w, images/boussempire-1120.webp 1120w" sizes="(min-width: 1200px) 1114px, (min-width: 992px) 934px, (min-width: 768px) 694px, (min-width: 576px) 514px, calc(100vw - 26px)" width="1120" height="605" loading="lazy" alt="BoussEmpire homepage with a city backdrop and About Us and Meet the Team buttons.">
+          </picture>
+          <figcaption class="px-3 py-2">Agency homepage</figcaption>
+        </figure>
+      </article>
+
+      <article class="project">
+        <div class="project-copy">
+          <p class="eyebrow">Drupal website</p>
+          <h2 class="project-title">Mwanaboka</h2>
+          <p>A community campaign website focused on supporting children’s education in Congo-Brazzaville.</p>
+        </div>
+        <div class="coursework-narrow">
+        <figure class="mb-0">
+          <!-- Keep the screenshot's original aspect ratio and offer two image widths. -->
+          <picture>
+            <img src="images/mwanaboka-360.webp" srcset="images/mwanaboka-360.webp 360w, images/mwanaboka-592.webp 592w" sizes="(min-width: 620px) 592px, calc(100vw - 26px)" width="592" height="478" loading="lazy" alt="Mwanaboka campaign page with children reading together and the heading Every child deserves a brighter start.">
+          </picture>
+          <figcaption class="px-3 py-2">Education campaign page</figcaption>
+        </figure>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Provide a link back to the top of the page. -->
+  <footer class="site-footer">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3 py-4">
+      <p class="mb-0">© Jonas Boussanzi</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
