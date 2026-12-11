@@ -1,0 +1,245 @@
+/* Define the portfolio palette and map it to Bootstrap’s global colour variables. */
+:root {
+  --portfolio-forest: #203a2d;
+  --portfolio-deep: #182c24;
+  --portfolio-cream: #f8f5ec;
+  --portfolio-mint: #dde7d7;
+  --portfolio-paper: #fffdf8;
+  --portfolio-border: #d9dfd3;
+  --portfolio-muted: #465b50;
+  --bs-primary: var(--portfolio-forest);
+  --bs-primary-rgb: 32, 58, 45;
+  --bs-body-bg: var(--portfolio-cream);
+  --bs-body-color: var(--portfolio-deep);
+  --bs-link-color: var(--portfolio-forest);
+  --bs-link-color-rgb: var(--bs-primary-rgb);
+  --bs-link-hover-color-rgb: 24, 44, 36;
+  --bs-body-line-height: 1.65;
+  --display-font: Georgia, "Times New Roman", serif;
+}
+
+/* Give keyboard users a visible focus ring. */
+:focus-visible {
+  outline: 3px solid #995019;
+  outline-offset: 4px;
+}
+
+/* Keep the skip link out of view until it receives focus. */
+.skip-link {
+  position: absolute;
+  z-index: 2;
+  top: 0.5rem;
+  left: 0.5rem;
+  transform: translateY(-180%);
+  padding: 0.65rem 1rem;
+  background: var(--portfolio-paper);
+  border-radius: 0.35rem;
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+/* Style the navigation background and divider. */
+.site-header {
+  background: var(--portfolio-paper);
+  border-bottom: 1px solid var(--portfolio-border);
+}
+
+.site-header a {
+  text-decoration: none;
+}
+
+.site-header a:hover {
+  text-decoration: underline;
+}
+
+.wordmark {
+  font-weight: 700;
+}
+
+.monogram {
+  display: inline-grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  background: var(--portfolio-forest);
+  color: var(--portfolio-paper);
+  font-family: var(--display-font);
+}
+
+/* Use layered gradients for the introduction background. */
+.hero {
+  background:
+    radial-gradient(ellipse at 88% 22%, #c9dbc3 0%, transparent 50%),
+    linear-gradient(150deg, var(--portfolio-mint), var(--portfolio-cream) 83%);
+  border-bottom: 1px solid var(--portfolio-border);
+}
+
+/* Use clamp() to keep the hero spacing within a readable range across screen sizes. */
+.hero-inner {
+  padding-top: clamp(4rem, 10vw, 8.5rem);
+  padding-bottom: clamp(3.5rem, 8vw, 7rem);
+}
+
+.eyebrow {
+  color: var(--portfolio-muted);
+  font-weight: 700;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.105em;
+  margin-bottom: 0.75rem;
+}
+
+/* Use the same serif font for the main heading and project titles. */
+.hero h1,
+.section-title,
+.project-copy h3 {
+  font-family: var(--display-font);
+}
+
+.hero h1 {
+  font-size: clamp(3.15rem, 10vw, 8.5rem);
+  line-height: 0.92;
+  letter-spacing: -0.06em;
+  margin: 0 0 1.65rem;
+}
+
+.hero h1 span {
+  color: #567b52;
+}
+
+.intro {
+  max-width: 38rem;
+  font-size: clamp(1.1rem, 2.4vw, 1.45rem);
+  margin-bottom: 1.75rem;
+  --animate-duration: 550ms;
+}
+
+/* Set Bootstrap’s component variables for the button’s default, hover, and active colours. */
+.btn-primary {
+  --bs-btn-bg: var(--bs-primary);
+  --bs-btn-border-color: var(--bs-primary);
+  --bs-btn-hover-bg: var(--portfolio-deep);
+  --bs-btn-hover-border-color: var(--portfolio-deep);
+  --bs-btn-active-bg: var(--portfolio-deep);
+  --bs-btn-active-border-color: var(--portfolio-deep);
+  padding: 0.7rem 1.15rem;
+  border-radius: 2rem;
+  font-weight: 650;
+}
+
+.btn-primary:focus-visible {
+  outline: 3px solid #995019;
+  outline-offset: 4px;
+}
+
+/* Share responsive vertical spacing across the Work and About sections. */
+.section-space {
+  padding-block: clamp(3rem, 7vw, 6rem);
+}
+
+.section-title {
+  font-size: clamp(2.45rem, 5vw, 4.6rem);
+  letter-spacing: -0.045em;
+  margin-bottom: 1.6rem;
+}
+
+/* Use the same border and rounded corners for each project card. */
+.feature,
+.project {
+  background: var(--portfolio-paper);
+  border: 1px solid var(--portfolio-border);
+  border-radius: 1.15rem;
+  overflow: hidden;
+}
+
+/* Let the covers fill their grid column while preserving the image aspect ratio. */
+picture,
+picture img {
+  display: block;
+  width: 100%;
+}
+
+picture img {
+  height: auto;
+}
+
+.project-copy {
+  padding: clamp(1.15rem, 3vw, 2.6rem);
+}
+
+.project-copy h3 {
+  font-size: clamp(1.9rem, 3vw, 3rem);
+  letter-spacing: -0.035em;
+}
+
+/* Make the native case-study toggle look interactive. */
+summary {
+  color: var(--portfolio-forest);
+  font-weight: 650;
+  cursor: pointer;
+  padding: 0.35rem 0;
+}
+
+summary:hover {
+  text-decoration: underline;
+}
+
+details p {
+  margin: 0.75rem 0 0;
+}
+
+/* Give the biography section its own background using the shared palette. */
+.about {
+  background: var(--portfolio-mint);
+  border-block: 1px solid var(--portfolio-border);
+  font-size: 1.12rem;
+}
+
+/* Use the darkest palette colour for the footer. */
+.site-footer {
+  background: var(--portfolio-deep);
+  color: var(--portfolio-paper);
+}
+
+.site-footer a {
+  color: inherit;
+}
+
+.site-footer a:focus-visible {
+  outline-color: var(--portfolio-mint);
+}
+
+/* Disable the introduction animation when the visitor requests reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  .animate__animated {
+    animation: none;
+  }
+}
+
+/* Mark the current page while keeping all four navigation links visible. */
+.site-header [aria-current="page"] {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+/* Match the project headings across the Websites and Coursework pages. */
+.project-title {
+  font-family: var(--display-font);
+  font-size: clamp(1.9rem, 3vw, 3rem);
+  letter-spacing: -0.035em;
+}
+
+/* Keep the smaller campaign screenshot close to its native resolution. */
+.coursework-narrow {
+  max-width: 37rem;
+  margin-inline: auto;
+}
+
+.coursework figcaption {
+  border-top: 1px solid var(--portfolio-border);
+  color: var(--portfolio-muted);
+}
